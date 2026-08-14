@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Khushi Razdan | Portfolio</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <!-- LOADING SCREEN -->
+
+<div id="loader">
+    <div class="loader-content">
+        <div class="loader-logo">KR.</div>
+
+        <div class="loader-text">
+            Turning ideas into impact.
+        </div>
+
+        <div class="loader-line">
+            <span></span>
+        </div>
+    </div>
+</div>
+
+    <!-- NAVIGATION -->
+
+<header>
+
+    <div class="logo">
+        KR.
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button id="themeToggle" class="theme-toggle">
+        ☾
+    </button>
+
+</header>
+
+
+    <!-- HERO -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-text">
+
+            <p class="eyebrow">
+                BUSINESS • CREATIVE • STRATEGY
+            </p>
+
+            <h1>
+                Hi, I'm
+                <span>Khushi.</span>
+            </h1>
+
+            <h2>
+                I turn ideas into
+                <span>impact.</span>
+            </h2>
+
+            <p class="intro">
+                B.Com (Hons.) student exploring
+                marketing, strategy, analytics,
+                content and creative problem-solving.
+            </p>
+
+            <div class="buttons">
+
+    <a href="#work" class="btn">
+        View My Work →
+    </a>
+
+    <a href="https://www.linkedin.com/in/khushirazdan/"
+       target="_blank"
+       class="btn secondary">
+        LinkedIn ↗
+    </a>
+
+</div>
+
+        <div class="hero-card">
+
+            <div class="hero-circle">
+                KR
+            </div>
+
+            <p>
+                Currently building,
+                learning & creating.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section id="about" class="section">
+
+        <p class="section-label">
+            01 — ABOUT
+        </p>
+
+        <h2>
+            More than a degree.
+            <br>
+            I'm building a toolkit.
+        </h2>
+
+        <p class="about-text">
+            I'm a B.Com (Hons.) student at
+            Lady Shri Ram College for Women,
+            interested in the intersection of
+            business, creativity, marketing
+            and strategy.
+        </p>
+
+    </section>
+<!-- PROJECTS -->
+
+<section class="section" id="projects">
+
+    <p class="section-label">
+        02 — PROJECTS
+    </p>
+
+    <h2>
+        Things I've
+        <br>
+        actually built.
+    </h2>
+
+    <div class="project-grid">
+
+        <div class="project-card"
+             onclick="openPortfolioProject('career')">
+
+            <div class="project-top">
+                <span>01</span>
+                <span>PRODUCT / STRATEGY</span>
+            </div>
+
+            <h3>
+                Career Development
+                Platform
+            </h3>
+
+            <p>
+                An interactive career workspace connecting
+                opportunities, applications, resumes,
+                interview preparation and AI-assisted guidance.
+            </p>
+
+            <div class="project-tags">
+                <span>Product</span>
+                <span>Strategy</span>
+                <span>AI</span>
+                <span>UX</span>
+            </div>
+
+            <div class="project-arrow">
+                Explore project →
+            </div>
+
+        </div>
+
+
+        <div class="project-card featured-project"
+             onclick="openPortfolioProject('finance')">
+
+            <div class="project-top">
+                <span>02</span>
+                <span>FINTECH / PRODUCT</span>
+            </div>
+
+            <h3>
+                Personal Finance
+                Platform
+            </h3>
+
+            <p>
+                An India-focused finance dashboard bringing
+                savings, investing, financial planning,
+                education and virtual practice together.
+            </p>
+
+            <div class="project-tags">
+                <span>Finance</span>
+                <span>Analytics</span>
+                <span>HTML</span>
+                <span>CSS</span>
+            </div>
+
+            <div class="project-arrow">
+                Explore project →
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECT POPUP -->
+
+<div id="portfolioProjectModal"
+     class="portfolio-project-modal">
+
+    <div class="portfolio-project-box">
+
+       <button type="button"
+        class="close-portfolio-project"
+        id="closePortfolioProject">
+    ×
+</button>
+
+        <span id="portfolioProjectType"
+              class="project-modal-type">
+        </span>
+
+        <h2 id="portfolioProjectTitle">
+        </h2>
+
+        <p id="portfolioProjectDescription">
+        </p>
+
+        <div class="project-preview">
+    <img id="portfolioProjectImage"
+         src=""
+         alt="Project preview">
+</div>
+
+<div id="portfolioProjectDetails">
+</div>
+
+</div>
+
+</div>
+
+<!-- WORK -->
+
+    <section id="work" class="section">
+
+        <p class="section-label">
+            03 — SELECTED WORK
+        </p>
+
+        <h2>
+            Things I've worked on.
+        </h2>
+
+
+        <div class="work-grid">
+
+          <div class="work-card" onclick="openProject('delta')">
+
+    <span>01</span>
+
+    <h3>
+        Delta Social Media
+    </h3>
+
+    <p>
+        Social media strategy,
+        content and digital campaigns.
+    </p>
+
+    <small>
+        Strategy • Content • Social Media →
+    </small>
+
+</div>
+
+
+           <div class="work-card" onclick="openProject('placement')">
+
+    <span>02</span>
+
+    <h3>
+        Placement Cell
+    </h3>
+
+    <p>
+        PR, engagement and
+        event communication.
+    </p>
+
+    <small>
+        PR • Engagement • Communication →
+    </small>
+
+</div>
+
+
+           <div class="work-card" onclick="openProject('sheelvate')">
+
+    <span>03</span>
+
+    <h3>
+        SheElevate
+    </h3>
+
+    <p>
+        Digital impact and
+        community-focused initiatives.
+    </p>
+
+    <small>
+        Digital Impact • Campaigns →
+    </small>
+
+</div>
+
+<div class="work-card" onclick="openProject('cases')">
+
+    <span>04</span>
+
+    <h3>
+        Case Competitions
+    </h3>
+
+    <p>
+        Business problems,
+        brand strategy and analysis.
+    </p>
+
+    <small>
+        Strategy • Research • Presentation →
+    </small>
+
+</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EXPERIENCE -->
+
+<section id="experience" class="section">
+
+    <p class="section-label">
+        04 — EXPERIENCE
+    </p>
+
+    <h2>
+        Where I've been
+        <br>
+        building experience.
+    </h2>
+
+    <div class="timeline">
+
+        <!-- CURRENT -->
+
+        <div class="timeline-item featured">
+
+            <span>2026 — PRESENT</span>
+
+            <h3>
+                Head — Comquest External Relations & Outreach
+            </h3>
+
+            <p>
+                Department of Commerce, Lady Shri Ram College for Women
+            </p>
+
+            <div class="experience-description">
+
+                <p>
+                    Leading external relations and outreach for
+                    Comquest, with a focus on partnerships,
+                    communication and stakeholder engagement.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- COMQUEST -->
+
+        <div class="timeline-item">
+
+            <span>2025 — 2026</span>
+
+            <h3>
+                Sub-head — Comquest, In-house Coordination
+            </h3>
+
+            <p>
+                Department of Commerce, LSR
+            </p>
+
+            <div class="experience-description">
+
+                <p>
+                    Led in-house logistics and procurement planning,
+                    vendor coordination, price evaluation and
+                    cross-functional event execution.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- STUDENTS UNION -->
+
+        <div class="timeline-item">
+
+            <span>2025 — 2026</span>
+
+            <h3>
+                Media & Publicity Core Member
+            </h3>
+
+            <p>
+                LSR Students' Union
+            </p>
+
+            <div class="experience-description">
+
+                <p>
+                    Contributed to institutional communication,
+                    publicity strategy, campaign planning and
+                    digital promotions for union-led initiatives.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PLACEMENT CELL -->
+
+        <div class="timeline-item">
+
+            <span>2025 — 2026</span>
+
+            <h3>
+                PR & Engagement Senior Associate
+            </h3>
+
+            <p>
+                The Placement Cell, LSR
+            </p>
+
+            <div class="experience-description">
+
+                <p>
+                    Worked on official communications, LinkedIn
+                    campaigns, orientation content, recruitment
+                    campaigns and promotional assets.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- ACCESSIBILITY -->
+
+        <div class="timeline-item">
+
+            <span>2025 — 2026</span>
+
+            <h3>
+                Accessibility Coordinator
+            </h3>
+
+            <p>
+                Department of Commerce, LSR
+            </p>
+
+            <div class="experience-description">
+
+                <p>
+                    Initiated alumni outreach and contributed to
+                    campaign ideation, event execution and
+                    accessibility-focused communication.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- DELTA -->
+
+        <div class="timeline-item">
+
+            <span>2025 — 2026</span>
+
+            <h3>
+                Social Media Head
+            </h3>
+
+            <p>
+                Delta — The Analytics Cell, LSR
+            </p>
+
+            <div class="experience-description">
+
+                <p>
+                    Selected as 1 of 3 Heads from 150+ applicants.
+                    Led social media strategy, content planning,
+                    campaigns and cross-functional execution.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- SHEELEVATE -->
+
+        <div class="timeline-item">
+
+            <span>2025 — 2026</span>
+
+            <h3>
+                Digital Impact Head
+            </h3>
+
+            <p>
+                Project SheElevate
+            </p>
+
+            <div class="experience-description">
+
+                <p>
+                    Led digital impact initiatives, social media
+                    strategy, launch content and campaign execution
+                    while guiding associates on content planning.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- EARLY EXPERIENCE -->
+
+        <div class="timeline-item">
+
+            <span>2024 — 2025</span>
+
+            <h3>
+                Volunteer & Event Coordination
+            </h3>
+
+            <p>
+                Department of Commerce, LSR
+            </p>
+
+            <div class="experience-description">
+
+                <p>
+                    Supported logistics, hospitality, outreach,
+                    publicity and media coverage across flagship
+                    college events.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- MCKINSEY -->
+
+        <div class="timeline-item">
+
+            <span>2025</span>
+
+            <h3>
+                McKinsey.org Forward Learning Program
+            </h3>
+
+            <p>
+                McKinsey & Company
+            </p>
+
+            <div class="experience-description">
+
+                <p>
+                    Completed structured learning in problem-solving,
+                    leadership, adaptability and business case
+                    applications.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- SKILLS -->
+
+    <section class="section">
+
+        <p class="section-label">
+            05 — CURRENTLY EXPLORING
+        </p>
+
+        <div class="skills">
+
+            <span>Marketing</span>
+            <span>Consulting</span>
+            <span>Data Analytics</span>
+            <span>Brand Strategy</span>
+            <span>Content</span>
+            <span>Business Strategy</span>
+
+        </div>
+
+    </section>
+
+   <!-- CERTIFICATIONS -->
+
+<section class="section" id="certifications">
+
+    <p class="section-label">
+        06 — LICENSES & CERTIFICATIONS
+    </p>
+
+    <h2>
+        Learning beyond
+        <br>
+        the classroom.
+    </h2>
+
+    <div class="cert-grid">
+
+        <div class="cert-card"
+             onclick="openCertificate('hubspot')">
+
+            <span class="cert-number">01</span>
+
+            <h3>Digital Marketing Certification</h3>
+
+            <p>HubSpot Academy</p>
+
+            <small>Issued Aug 2026</small>
+
+            <div class="cert-link">
+                View certificate →
+            </div>
+
+        </div>
+
+
+        <div class="cert-card"
+             onclick="openCertificate('financial')">
+
+            <span class="cert-number">02</span>
+
+            <h3>Financial Analyst Course</h3>
+
+            <p>365 Careers · Udemy</p>
+
+            <small>Issued Aug 2026</small>
+
+            <div class="cert-link">
+                View certificate →
+            </div>
+
+        </div>
+
+
+        <div class="cert-card"
+             onclick="openCertificate('datascience')">
+
+            <span class="cert-number">03</span>
+
+            <h3>Data Science & Analytics</h3>
+
+            <p>HP</p>
+
+            <small>Issued Mar 2026</small>
+
+            <div class="cert-link">
+                View certificate →
+            </div>
+
+        </div>
+
+
+        <div class="cert-card"
+             onclick="openCertificate('critical')">
+
+            <span class="cert-number">04</span>
+
+            <h3>Critical Thinking in the AI Era</h3>
+
+            <p>HP</p>
+
+            <small>Issued Mar 2026</small>
+
+            <div class="cert-link">
+                View certificate →
+            </div>
+
+        </div>
+
+
+        <div class="cert-card"
+             onclick="openCertificate('analytics')">
+
+            <span class="cert-number">05</span>
+
+            <h3>Data Analytics</h3>
+
+            <p>Tutedude</p>
+
+            <small>Issued Feb 2026</small>
+
+            <div class="cert-link">
+                View certificate →
+            </div>
+
+        </div>
+
+
+        <div class="cert-card featured-cert"
+             onclick="openCertificate('mckinsey')">
+
+            <span class="cert-number">06</span>
+
+            <h3>McKinsey.org Forward</h3>
+
+            <p>McKinsey & Company</p>
+
+            <small>Issued Dec 2025</small>
+
+            <div class="cert-link">
+                View certificate →
+            </div>
+
+        </div>
+
+
+        <div class="cert-card"
+             onclick="openCertificate('aitools')">
+
+            <span class="cert-number">07</span>
+
+            <h3>AI Tools Workshop</h3>
+
+            <p>Be10x</p>
+
+            <small>Issued Dec 2025</small>
+
+            <div class="cert-link">
+                View certificate →
+            </div>
+
+        </div>
+
+
+        <div class="cert-card"
+             onclick="openCertificate('green')">
+
+            <span class="cert-number">08</span>
+
+            <h3>Green Skills Passport</h3>
+
+            <p>EY × Microsoft</p>
+
+            <small>Issued Oct 2025</small>
+
+            <div class="cert-link">
+                View certificate →
+            </div>
+
+        </div>
+
+
+        <div class="cert-card"
+             onclick="openCertificate('ai')">
+
+            <span class="cert-number">09</span>
+
+            <h3>AI Skills Passport</h3>
+
+            <p>EY × Microsoft</p>
+
+            <small>Issued Oct 2025</small>
+
+            <div class="cert-link">
+                View certificate →
+            </div>
+
+        </div>
+
+
+        <div class="cert-card"
+             onclick="openCertificate('nsdc')">
+
+            <span class="cert-number">10</span>
+
+            <h3>Junior Skills Championship</h3>
+
+            <p>NSDC</p>
+
+            <small>National Level · Jan 2021</small>
+
+            <div class="cert-link">
+                View achievement →
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CERTIFICATE POPUP -->
+
+<div id="certificateModal" class="certificate-modal">
+
+    <div class="certificate-box">
+
+        <button class="close-certificate"
+                onclick="closeCertificate()">
+            ×
+        </button>
+
+        <span class="cert-modal-label">
+            LICENSE / CERTIFICATION
+        </span>
+
+        <h2 id="certificateTitle"></h2>
+
+        <p id="certificateIssuer"></p>
+
+        <div class="certificate-info"
+             id="certificateInfo">
+        </div>
+
+        <p id="certificateDescription"></p>
+
+        <a id="certificateLink"
+           class="btn"
+           target="_blank"
+           style="display:none;">
+            View Credential ↗
+        </a>
+
+    </div>
+
+</div>
+
+<!-- CURRENTLY EXPLORING -->
+
+<section class="section exploring" id="exploring">
+
+    <p class="section-label">
+        07 — CURRENTLY EXPLORING
+    </p>
+
+    <h2>
+        Always learning.
+        <br>
+        Always building.
+    </h2>
+
+    <div class="exploring-grid">
+
+        <div class="explore-card">
+            <span>01</span>
+            <h3>Data Analytics</h3>
+            <p>
+                Turning data into insights, decisions
+                and better business questions.
+            </p>
+        </div>
+
+        <div class="explore-card">
+            <span>02</span>
+            <h3>Digital Marketing</h3>
+            <p>
+                Exploring content, social strategy,
+                campaigns and digital growth.
+            </p>
+        </div>
+
+        <div class="explore-card">
+            <span>03</span>
+            <h3>Business Strategy</h3>
+            <p>
+                Learning how ideas become structured
+                solutions to real business problems.
+            </p>
+        </div>
+
+        <div class="explore-card">
+            <span>04</span>
+            <h3>Financial Analysis</h3>
+            <p>
+                Building stronger foundations in
+                finance, markets and analysis.
+            </p>
+        </div>
+
+        <div class="explore-card">
+            <span>05</span>
+            <h3>Spanish</h3>
+            <p>
+                Learning Spanish and gradually building
+                everyday conversational skills.
+            </p>
+        </div>
+
+        <div class="explore-card explore-highlight">
+            <span>06</span>
+            <h3>Building Things</h3>
+            <p>
+                Turning ideas into small digital
+                projects using code.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+<!-- BEYOND THE RESUME -->
+
+<section class="section beyond-resume" id="beyond">
+
+    <p class="section-label">
+        08 — BEYOND THE RESUME
+    </p>
+
+    <h2>
+        A little more
+        <br>
+        about me.
+    </h2>
+
+    <div class="beyond-grid">
+
+        <div class="beyond-card large-card">
+            <span>01</span>
+
+            <h3>Curious by default.</h3>
+
+            <p>
+                I like learning things outside my immediate
+                coursework — from analytics and finance to
+                languages, digital products and whatever
+                catches my curiosity next.
+            </p>
+        </div>
+
+
+        <div class="beyond-card">
+            <span>02</span>
+
+            <h3>Competitive spirit.</h3>
+
+            <p>
+                Sports taught me consistency, discipline
+                and how to keep going when things don't
+                go exactly according to plan.
+            </p>
+        </div>
+
+
+        <div class="beyond-card">
+            <span>03</span>
+
+            <h3>Creative energy.</h3>
+
+            <p>
+                I enjoy turning ideas into visuals,
+                campaigns, content and digital experiences.
+            </p>
+        </div>
+
+
+        <div class="beyond-card highlight-beyond">
+            <span>04</span>
+
+            <h3>Currently: building.</h3>
+
+            <p>
+                Learning code, experimenting with ideas
+                and turning random “what if?” thoughts
+                into actual projects.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- CONTACT -->
+
+    <section id="contact" class="contact">
+
+        <p class="section-label">
+            09 — CONTACT
+        </p>
+
+        <h2>
+            Let's build something.
+        </h2>
+
+        <p>
+            Have an idea, opportunity or
+            interesting problem?
+        </p>
+
+        <a href="mailto:your-Khushiraz18@gmail.com"
+           class="btn">
+            Say Hello →
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Khushi Razdan
+        </p>
+
+        <p>
+            Built with HTML, CSS & JavaScript.
+        </p>
+
+    </footer>
+
+
+    <!-- PROJECT POPUP -->
+
+<div id="projectModal" class="project-modal">
+
+    <div class="project-box">
+
+        <button class="close-project"
+                onclick="closeProject()">
+            ×
+        </button>
+
+        <p class="section-label">
+            PROJECT
+        </p>
+
+        <h2 id="projectTitle">
+            Project
+        </h2>
+
+        <p id="projectDescription">
+        </p>
+
+        <div id="projectDetails">
+        </div>
+
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+
+</html>
